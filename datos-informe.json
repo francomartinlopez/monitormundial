@@ -1,20 +1,20 @@
 {
  "web": "Monitor Mundial",
  "version": "1.3",
- "generado": "2026-11-28T09:56:13-03:00",
+ "generado": "2026-12-05T09:54:54-03:00",
  "indicadores": [
   {
    "id": "riesgo-pais-argentina",
    "nombre": "Riesgo país (EMBI Argentina)",
-   "valor": 960,
+   "valor": 923,
    "unidad": "pb",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -110,
+    "valor": -37,
     "unidad": "p. b.",
     "contra": "semana anterior"
    },
-   "fuente_original": "Rava · El Cronista · Infobae (JP Morgan)",
+   "fuente_original": "Rava · Infobae · Ámbito (JP Morgan)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -30,20 +30,32 @@
    "url": "https://www.rava.com/cotizaciones/historico/riesgo-pais",
    "tipo_valor": "tasa",
    "frecuencia": "semanal",
-   "comparar": []
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 960
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 923
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ]
   },
   {
    "id": "merval-pesos",
    "nombre": "Merval en pesos (MSCI Merval)",
-   "valor": 83903,
+   "valor": 83318,
    "unidad": "pts",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 3.26,
+    "valor": -0.7,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "Rava (MSCI Merval)",
+   "fuente_original": "Rava (MSCI Merval) · Infobae",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -57,16 +69,28 @@
    "url": "https://www.rava.com/cotizaciones/historico/merval",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
-   "comparar": []
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 83903
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 83318
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ]
   },
   {
    "id": "merval-dolares",
    "nombre": "Merval en dólares (CCL)",
-   "valor": 47.82,
+   "valor": 47.56,
    "unidad": "USD (CCL)",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 5.89,
+    "valor": -0.54,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -92,6 +116,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 47.82
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 47.56
     }
    ],
    "comparar": [
@@ -101,11 +129,11 @@
   {
    "id": "indice-adr-argentinos",
    "nombre": "Índice de ADR argentinos (base 31/12/2025 = 100)",
-   "valor": 63.7,
+   "valor": 63.5,
    "unidad": "base 31/12/2025 = 100",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 7.19,
+    "valor": -0.28,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -123,20 +151,32 @@
    "url": "https://stockanalysis.com/stocks/ggal/history/",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
-   "comparar": []
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 63.7
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 63.5
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ]
   },
   {
    "id": "petroleo-brent",
    "nombre": "Petróleo Brent",
-   "valor": 95.44,
+   "valor": 91.47,
    "unidad": "USD/bbl",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 3.1,
+    "valor": -4.16,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "The Vibes vía Newswav · Political.org · Finimize",
+   "fuente_original": "Investing.com · Trading Economics",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "mundo",
@@ -153,7 +193,7 @@
    "exposicion": [
     "Energía intensiva"
    ],
-   "url": "https://newswav.com/article/oil-prices-rebound-weekly-as-hormuz-attacks-revive-supply-concerns-dollar-g-A2611_Auk6cV",
+   "url": "https://www.investing.com/commodities/brent-oil",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
    "serie": [
@@ -164,6 +204,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 95.44
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 91.47
     }
    ],
    "comparar": [
@@ -173,11 +217,11 @@
   {
    "id": "soja-chicago",
    "nombre": "Soja (Chicago)",
-   "valor": 465.3,
+   "valor": 462.2,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 3.73,
+    "valor": -0.65,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -198,7 +242,7 @@
    "exposicion": [
     "Exporta"
    ],
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-november-27-2026/",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-4-2026/",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
    "serie": [
@@ -209,6 +253,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 465.3
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 462.2
     }
    ],
    "comparar": [
@@ -224,15 +272,15 @@
   {
    "id": "maiz-chicago",
    "nombre": "Maíz (Chicago)",
-   "valor": 175.9,
+   "valor": 175.0,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 2.88,
+    "valor": -0.5,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "CBOT dic. (Brownfield)",
+   "fuente_original": "CBOT dic. (Trading Economics · Brownfield)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "mundo",
@@ -249,7 +297,7 @@
    "exposicion": [
     "Exporta"
    ],
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-november-27-2026/",
+   "url": "https://tradingeconomics.com/commodity/corn",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
    "serie": [
@@ -260,6 +308,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 175.9
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 175.0
     }
    ],
    "comparar": [
@@ -275,15 +327,15 @@
   {
    "id": "trigo-chicago",
    "nombre": "Trigo (Chicago)",
-   "valor": 208.2,
+   "valor": 204.8,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -1.35,
+    "valor": -1.59,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "CBOT dic. (Brownfield · Trading Economics)",
+   "fuente_original": "CBOT dic. (Trading Economics · Brownfield)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "mundo",
@@ -300,7 +352,7 @@
    "exposicion": [
     "Exporta"
    ],
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-november-27-2026/",
+   "url": "https://tradingeconomics.com/commodity/wheat",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
    "serie": [
@@ -311,6 +363,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 208.2
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 204.8
     }
    ],
    "comparar": [
@@ -326,11 +382,11 @@
   {
    "id": "soja-fob-argentina",
    "nombre": "Soja FOB oficial (puertos argentinos)",
-   "valor": 493,
+   "valor": 488,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 4.01,
+    "valor": -1.01,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -354,7 +410,19 @@
    "url": "https://www.magyp.gob.ar/mercadosagropecuarios/precios.php",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
-   "comparar": [],
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 493
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 488
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ],
    "grupo": {
     "id": "precios-granos-fob-argentina",
     "nombre": "Precios FOB oficiales de granos",
@@ -423,11 +491,11 @@
   {
    "id": "maiz-fob-argentina",
    "nombre": "Maíz FOB oficial (puertos argentinos)",
-   "valor": 202,
+   "valor": 201,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 2.54,
+    "valor": -0.5,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -451,7 +519,19 @@
    "url": "https://www.magyp.gob.ar/mercadosagropecuarios/precios.php",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
-   "comparar": [],
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 202
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 201
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ],
    "grupo": {
     "id": "precios-granos-fob-argentina",
     "nombre": "Precios FOB oficiales de granos",
@@ -462,11 +542,11 @@
   {
    "id": "trigo-fob-argentina",
    "nombre": "Trigo FOB oficial (puertos argentinos)",
-   "valor": 220,
+   "valor": 226,
    "unidad": "USD/t",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -0.45,
+    "valor": 2.73,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -490,7 +570,19 @@
    "url": "https://www.magyp.gob.ar/mercadosagropecuarios/precios.php",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
-   "comparar": [],
+   "serie": [
+    {
+     "fecha": "2026-11-27",
+     "valor": 220
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 226
+    }
+   ],
+   "comparar": [
+    "mensual"
+   ],
    "grupo": {
     "id": "precios-granos-fob-argentina",
     "nombre": "Precios FOB oficiales de granos",
@@ -501,15 +593,15 @@
   {
    "id": "real-por-dolar",
    "nombre": "Real brasileño por dólar (nominal)",
-   "valor": 5.516,
+   "valor": 5.708,
    "unidad": "BRL",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -7.0,
+    "valor": 3.5,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "Agência Estado vía Mix Vale y JM Online · Yahoo Finance",
+   "fuente_original": "Campo Grande News · Yahoo Finance",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "país",
@@ -523,7 +615,7 @@
     "Exporta",
     "Importa insumos"
    ],
-   "url": "https://www.mixvale.com.br/2026/11/28/dolar-cai-397-e-fecha-a-r-551-apos-confirmacao-de-trabuco-na-fazenda/",
+   "url": "https://www.campograndenews.com.br/economia/dolar-supera-r-5-70-e-bolsa-encerra-semana-com-queda-de-3-56",
    "tipo_valor": "nivel",
    "frecuencia": "semanal",
    "serie": [
@@ -534,6 +626,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 5.516
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 5.708
     }
    ],
    "comparar": [
@@ -543,15 +639,15 @@
   {
    "id": "yuan-por-dolar",
    "nombre": "Yuan por dólar (nominal)",
-   "valor": 6.6541,
+   "valor": 6.66,
    "unidad": "CNY",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -0.2,
+    "valor": 0.1,
     "unidad": "%",
     "contra": "semana anterior"
    },
-   "fuente_original": "Yahoo Finance · FRED (DEXCHUS, hasta 13/11)",
+   "fuente_original": "Yahoo Finance · FRED (DEXCHUS, hasta 23/11)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "país",
@@ -576,6 +672,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 6.6541
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 6.66
     }
    ],
    "comparar": [
@@ -585,11 +685,11 @@
   {
    "id": "indice-dolar-dxy",
    "nombre": "Índice del dólar (DXY)",
-   "valor": 104.01,
+   "valor": 104.9,
    "unidad": "pts",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 0.2,
+    "valor": 0.9,
     "unidad": "%",
     "contra": "semana anterior"
    },
@@ -617,6 +717,10 @@
     {
      "fecha": "2026-11-27",
      "valor": 104.01
+    },
+    {
+     "fecha": "2026-12-04",
+     "valor": 104.9
     }
    ],
    "comparar": [
@@ -653,15 +757,15 @@
   {
    "id": "adr-ypf",
    "nombre": "ADR YPF (YPF, Nueva York)",
-   "valor": 31.85,
+   "valor": 33.25,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": -1.5,
+    "valor": 4.4,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 31,85)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 33,25)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -684,15 +788,15 @@
   {
    "id": "adr-pam",
    "nombre": "ADR Pampa Energía (PAM, Nueva York)",
-   "valor": 63.21,
+   "valor": 62.12,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 4.3,
+    "valor": -1.7,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 63,21)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 62,12)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -715,15 +819,15 @@
   {
    "id": "adr-vist",
    "nombre": "ADR Vista Energy (VIST, Nueva York)",
-   "valor": 51.75,
+   "valor": 50.21,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 4.4,
+    "valor": -3.0,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 51,75)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 50,21)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -746,15 +850,15 @@
   {
    "id": "adr-tgs",
    "nombre": "ADR Transportadora de Gas del Sur (TGS, Nueva York)",
-   "valor": 20.42,
+   "valor": 20.86,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 6.2,
+    "valor": 2.2,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 20,42)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 20,86)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -777,15 +881,15 @@
   {
    "id": "adr-cepu",
    "nombre": "ADR Central Puerto (CEPU, Nueva York)",
-   "valor": 10.95,
+   "valor": 10.51,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 12.4,
+    "valor": -4.0,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 10,95)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 10,51)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -808,15 +912,15 @@
   {
    "id": "adr-edn",
    "nombre": "ADR Edenor (EDN, Nueva York)",
-   "valor": 12.39,
+   "valor": 12.77,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 7.7,
+    "valor": 3.1,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 12,39)",
+   "fuente_original": "Yahoo Finance (cierre 04/12: 12,77)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -839,15 +943,15 @@
   {
    "id": "adr-ggal",
    "nombre": "ADR Grupo Financiero Galicia (GGAL, Nueva York)",
-   "valor": 28.08,
+   "valor": 27.37,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 11.0,
+    "valor": -2.5,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 28,08)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 27,37)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -870,15 +974,15 @@
   {
    "id": "adr-bma",
    "nombre": "ADR Banco Macro (BMA, Nueva York)",
-   "valor": 52.38,
+   "valor": 51.85,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 5.1,
+    "valor": -1.0,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 52,38)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 51,85)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -901,15 +1005,15 @@
   {
    "id": "adr-bbar",
    "nombre": "ADR BBVA Argentina (BBAR, Nueva York)",
-   "valor": 9.24,
+   "valor": 8.59,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 5.2,
+    "valor": -7.0,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 9,24)",
+   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 04/12: 8,59)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -932,15 +1036,15 @@
   {
    "id": "adr-supv",
    "nombre": "ADR Grupo Supervielle (SUPV, Nueva York)",
-   "valor": 5.02,
+   "valor": 4.98,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 11.3,
+    "valor": -0.8,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 5,02)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 4,98)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -963,15 +1067,15 @@
   {
    "id": "adr-teo",
    "nombre": "ADR Telecom Argentina (TEO, Nueva York)",
-   "valor": 10.49,
+   "valor": 10.22,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 9.5,
+    "valor": -2.6,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 10,49)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 10,22)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -994,15 +1098,15 @@
   {
    "id": "adr-loma",
    "nombre": "ADR Loma Negra (LOMA, Nueva York)",
-   "valor": 8.77,
+   "valor": 9.53,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 10.6,
+    "valor": 8.7,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 8,77)",
+   "fuente_original": "Yahoo Finance y Stock Analysis · Infobae (variación del día) (cierre 04/12: 9,53)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1026,15 +1130,15 @@
   {
    "id": "adr-irs",
    "nombre": "ADR IRSA (IRS, Nueva York)",
-   "valor": 11.43,
+   "valor": 11.27,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 7.1,
+    "valor": -1.4,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance (cierre 27/11: 11,43) · StockScan y Digrin (cierre 2025)",
+   "fuente_original": "Yahoo Finance · StockScan y Digrin (cierre 2025) (cierre 04/12: 11,27)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1057,15 +1161,15 @@
   {
    "id": "adr-cresy",
    "nombre": "ADR Cresud (CRESY, Nueva York)",
-   "valor": 8.6,
+   "valor": 8.36,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 10.5,
+    "valor": -2.8,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance · Infobae (variación semanal) · StockScan y Digrin (cierre 2025) (cierre 27/11: 8,6)",
+   "fuente_original": "Yahoo Finance · StockScan y Digrin (cierre 2025) (cierre 04/12: 8,36)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1089,15 +1193,15 @@
   {
    "id": "adr-caap",
    "nombre": "ADR Corporación América Airports (CAAP, Nueva York)",
-   "valor": 23.0,
+   "valor": 23.11,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 3.9,
+    "valor": 0.5,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 23)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 23,11)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1120,15 +1224,15 @@
   {
    "id": "adr-meli",
    "nombre": "ADR Mercado Libre (MELI, Nueva York)",
-   "valor": 1532.92,
+   "valor": 1479.54,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 13.1,
+    "valor": -3.5,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 1532,92)",
+   "fuente_original": "Yahoo Finance · Infobae (variación del día) (cierre 04/12: 1479,54)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1151,15 +1255,15 @@
   {
    "id": "adr-glob",
    "nombre": "ADR Globant (GLOB, Nueva York)",
-   "valor": 51.4,
+   "valor": 47.42,
    "unidad": "USD",
-   "fecha_dato": "2026-11-27",
+   "fecha_dato": "2026-12-04",
    "variacion": {
-    "valor": 23.5,
+    "valor": -7.7,
     "unidad": "%",
     "contra": "viernes anterior"
    },
-   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 27/11: 51,4)",
+   "fuente_original": "Yahoo Finance y Stock Analysis (cierre 04/12: 47,42)",
    "eje": "Economía internacional",
    "alcance": {
     "nivel": "nacional",
@@ -1182,10 +1286,101 @@
  ],
  "novedades": [
   {
-   "id": "2026-11-27-ee-uu-argentina-acuerdo-de-comercio-e-inversion-reciprocos-a",
-   "fecha_dato": "2026-11-27",
+   "id": "2026-12-04-cumbre-del-mercosur-brasil-amenaza-con-endurecer-reglas-por-",
+   "fecha_dato": "2026-12-04",
+   "titulo": "Cumbre del Mercosur: Brasil amenaza con endurecer reglas por los acuerdos individuales",
+   "resumen": "En la cumbre de Montevideo del 4/12, Argentina asumió la presidencia pro tempore (primer semestre de 2027). Lula dijo que los acuerdos individuales con EE.UU.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Brasil"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+  },
+  {
+   "id": "2026-12-04-ee-uu-entra-en-vigor-la-seccion-232-al-polisilicio-y-los-pan",
+   "fecha_dato": "2026-12-04",
+   "titulo": "EE.UU.: entra en vigor la Sección 232 al polisilicio y los paneles solares",
+   "resumen": "Desde el 4/12 rige la proclama del 6/8/2026: precios mínimos de importación (USD 21/kg el polisilicio, USD 100/kg lingotes y obleas, USD 0,22/W celdas y USD 0,38/W paneles; si se importa más barato se paga la diferencia) más un arancel de 15%. UE, Japón, Corea, Taiwán y Suiza pagan 15% en total; Reino Unido, 10%.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Estados Unidos"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta",
+    "Importa insumos"
+   ],
+   "url": "https://www.solar.com/learn/new-solar-tariffs-2026-what-they-mean-for-rooftop-solar-prices/"
+  },
+  {
+   "id": "2026-12-03-ee-uu-arancel-adicional-del-10-regimen-de-julio-de-2026",
+   "fecha_dato": "2026-12-03",
+   "titulo": "EE.UU.: arancel adicional del 10% (régimen de julio de 2026)",
+   "resumen": "10% adicional, la franja más baja del régimen (al resto le tocó 12,5%). Según Perfil se adoptó bajo la Sección 301 y reemplazó al 10% universal que venció el 24/7. Hay 2.212 posiciones arancelarias argentinas que entran al 0%: las 1.675 del acuerdo bilateral más 537 agregadas por la USTR. Vigente desde el 24/7/2026.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Estados Unidos"
+   },
+   "rubros": [
+    "Agro",
+    "Industria",
+    "Minería",
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://www.perfil.com/noticias/economia/argentina-mantendra-el-arancel-mas-bajo-de-estados-unidos-y-amplia-beneficios-para-sus-exportaciones-a40.phtml"
+  },
+  {
+   "id": "2026-12-03-uemercosur-acuerdo-comercial-interino-aplicado-de-forma-prov",
+   "fecha_dato": "2026-12-03",
+   "titulo": "UE–Mercosur: acuerdo comercial interino aplicado de forma provisional",
+   "resumen": "La UE elimina aranceles sobre el 92% de las importaciones del Mercosur y da acceso preferencial a otro 7,5% mediante cupos. La carne dentro de cupo paga 7,5% desde el primer día. Hay una cláusula de salvaguardia bilateral. Se aplica de forma provisional desde el 1/5/2026.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Unión Europea"
+   },
+   "rubros": [
+    "Agro",
+    "Industria",
+    "Energía"
+   ],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta",
+    "Importa insumos"
+   ],
+   "url": "https://www.lanacion.com.py/politica/2026/12/04/mercosur-sigue-sin-acuerdo-sobre-el-reparto-de-cuotas-de-exportacion-hacia-la-union-europea/"
+  },
+  {
+   "id": "2026-12-03-ee-uu-argentina-acuerdo-de-comercio-e-inversion-reciprocos-a",
+   "fecha_dato": "2026-12-03",
    "titulo": "EE.UU.–Argentina: Acuerdo de Comercio e Inversión Recíprocos (ARTI)",
-   "resumen": "Se firmó el 5/2/2026 en Washington. En octubre se firmó un protocolo de enmienda (Quirno–Greer) que quita las referencias a los aranceles recíprocos anulados por la Corte Suprema. EE.UU. ratificó el trato de nación más favorecida para los productos argentinos. Sin ratificar y sin vigencia (registro de tratados de Cancillería).",
+   "resumen": "Se firmó el 5/2/2026 en Washington. En octubre se firmó un protocolo de enmienda (Quirno–Greer) que quita las referencias a los aranceles recíprocos anulados por la Corte Suprema. EE.UU. ratificó el trato de nación más favorecida para los productos argentinos. Sin vigencia todavía.",
    "tipo": "medida comercial",
    "eje": "Economía internacional",
    "alcance": {
@@ -1203,7 +1398,93 @@
    "exposicion": [
     "Exporta"
    ],
-   "url": "https://www.canal26.com/politica/2026/11/27/sesiones-extraordinarias-el-gobierno-enviara-al-congreso-el-acuerdo-comercial-con-eeuu/"
+   "url": "https://www.parlamentario.com/2026/12/02/el-gobierno-envio-al-senado-un-amplio-proyecto-para-fortalecer-la-alianza-estrategica-con-estados-unidos/"
+  },
+  {
+   "id": "2026-12-03-mercosurue-primer-consejo-de-comercio-sin-acuerdo-sobre-los-",
+   "fecha_dato": "2026-12-03",
+   "titulo": "Mercosur–UE: primer Consejo de Comercio, sin acuerdo sobre los cupos",
+   "resumen": "Primera reunión ministerial del acuerdo interino en Montevideo, con el comisario Maroš Šefčovič. Según él, desde el 1/5 las exportaciones del Mercosur a la UE subieron 27% y las de la UE al Mercosur, 9%.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Mercosur"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://www.lanacion.com.py/politica/2026/12/04/mercosur-sigue-sin-acuerdo-sobre-el-reparto-de-cuotas-de-exportacion-hacia-la-union-europea/"
+  },
+  {
+   "id": "2026-12-03-el-acuerdo-comercial-con-ee-uu-llego-al-senado-y-tiene-dicta",
+   "fecha_dato": "2026-12-03",
+   "titulo": "El acuerdo comercial con EE.UU. llegó al Senado y tiene dictamen",
+   "resumen": "El 2/12 el Gobierno envió al Senado el proyecto que aprueba el Acuerdo de Comercio e Inversión Recíprocos (ARTI), firmado el 5/2/2026 y enmendado el 14/10, junto con otros siete instrumentos. El 3/12 obtuvo dictamen de comisión y se votaría en unas dos semanas (Ámbito); después pasa a Diputados.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Estados Unidos"
+   },
+   "rubros": [
+    "Agro"
+   ],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://www.parlamentario.com/2026/12/02/el-gobierno-envio-al-senado-un-amplio-proyecto-para-fortalecer-la-alianza-estrategica-con-estados-unidos/"
+  },
+  {
+   "id": "2026-12-03-ee-uu-publica-las-propuestas-de-aranceles-por-sobrecapacidad",
+   "fecha_dato": "2026-12-03",
+   "titulo": "EE.UU. publica las propuestas de aranceles por 'sobrecapacidad' y contra Brasil",
+   "resumen": "El 2 y 3/12 salieron en el Federal Register los avisos de la USTR anunciados el 25/11: aranceles adicionales propuestos de hasta 35% a 14 economías por 'sobrecapacidad' (comentarios hasta el 5/1/2027, audiencias desde el 25/1) y cambios a la Sección 301 contra Brasil (azúcar y aviones; comentarios hasta el 30/12).",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Estados Unidos"
+   },
+   "rubros": [],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://importivity.com/tariff-news/"
+  },
+  {
+   "id": "2026-12-03-china-pide-a-mexico-revisar-sus-aranceles-de-hasta-50-a-pais",
+   "fecha_dato": "2026-12-03",
+   "titulo": "China pide a México revisar sus aranceles de hasta 50% a países sin tratado",
+   "resumen": "En la 11.ª reunión del Grupo de Trabajo de Alto Nivel México–China, en Pekín, China pidió reconsiderar los aranceles de hasta 50% que México aplica a 1.463 posiciones de países sin tratado. México, por su parte, pidió acelerar protocolos para exportar a China palta, carne vacuna, cerdo y mariscos. Una sola fuente.",
+   "tipo": "medida comercial",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "México"
+   },
+   "rubros": [
+    "Industria"
+   ],
+   "subrubros": [],
+   "exposicion": [
+    "Exporta"
+   ],
+   "url": "https://mexicobusiness.news/trade-and-investment/news/critical-minerals-china-tariffs-steel-relief-week-trade"
   },
   {
    "id": "2026-11-26-ue-reglamento-de-deforestacion-eudr",
@@ -1248,141 +1529,6 @@
     "Exporta"
    ],
    "url": "https://www.tierrafuerte.mx/archivos/90203"
-  },
-  {
-   "id": "2026-11-25-ee-uu-arancel-adicional-del-10-regimen-de-julio-de-2026",
-   "fecha_dato": "2026-11-25",
-   "titulo": "EE.UU.: arancel adicional del 10% (régimen de julio de 2026)",
-   "resumen": "10% adicional, la franja más baja del régimen (al resto le tocó 12,5%). Según Perfil se adoptó bajo la Sección 301 y reemplazó al 10% universal que venció el 24/7. Hay 2.212 posiciones arancelarias argentinas que entran al 0%: las 1.675 del acuerdo bilateral más 537 agregadas por la USTR. Vigente desde el 24/7/2026.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Estados Unidos"
-   },
-   "rubros": [
-    "Agro",
-    "Industria",
-    "Minería",
-    "Energía"
-   ],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta"
-   ],
-   "url": "https://www.perfil.com/noticias/economia/argentina-mantendra-el-arancel-mas-bajo-de-estados-unidos-y-amplia-beneficios-para-sus-exportaciones-a40.phtml"
-  },
-  {
-   "id": "2026-11-25-ee-uu-propone-aranceles-de-hasta-35-a-14-economias-por-sobre",
-   "fecha_dato": "2026-11-25",
-   "titulo": "EE.UU. propone aranceles de hasta 35% a 14 economías por 'sobrecapacidad'",
-   "resumen": "Tras una investigación de ocho meses por Sección 301, la USTR concluyó que esas 14 economías tienen políticas de sobrecapacidad industrial y propuso aranceles: Vietnam hasta 35%, India hasta 25%, China y Singapur hasta 20%, el Sudeste Asiático y Bangladesh hasta 18%, y UE, Japón, Corea, Suiza y Taiwán hasta 15%. México y Noruega quedaron sin decisión.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Estados Unidos"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta"
-   ],
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
-  },
-  {
-   "id": "2026-11-25-ee-uu-propone-endurecer-la-seccion-301-contra-brasil",
-   "fecha_dato": "2026-11-25",
-   "titulo": "EE.UU. propone endurecer la Sección 301 contra Brasil",
-   "resumen": "Sobre el arancel de 25% vigente desde el 20/7/2026 a ciertos bienes brasileños, la USTR propone un arancel específico extra al azúcar de Brasil, subir el arancel fuera de cupo al azúcar de todos los orígenes y terminar la exención a los aviones terminados, que pagarían 10%. Comentarios hasta el 30/12 y audiencia el 14/1/2027.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Estados Unidos"
-   },
-   "rubros": [],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta"
-   ],
-   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
-  },
-  {
-   "id": "2026-11-23-uemercosur-acuerdo-comercial-interino-aplicado-de-forma-prov",
-   "fecha_dato": "2026-11-23",
-   "titulo": "UE–Mercosur: acuerdo comercial interino aplicado de forma provisional",
-   "resumen": "La UE elimina aranceles sobre el 92% de las importaciones del Mercosur y da acceso preferencial a otro 7,5% mediante cupos. La carne dentro de cupo paga 7,5% desde el primer día. Hay una cláusula de salvaguardia bilateral. Se aplica de forma provisional desde el 1/5/2026.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Unión Europea"
-   },
-   "rubros": [
-    "Agro",
-    "Industria",
-    "Energía"
-   ],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta",
-    "Importa insumos"
-   ],
-   "url": "https://www.noticiasagropecuarias.com/2026/11/23/mercosur-ue-los-primeros-6-meses-del-acuerdo-mostraron-avances-comerciales-y-diferencias-por-los-cupos-de-carne/"
-  },
-  {
-   "id": "2026-11-23-mercosurue-primer-balance-del-acuerdo-y-pelea-por-el-cupo-de",
-   "fecha_dato": "2026-11-23",
-   "titulo": "Mercosur–UE: primer balance del acuerdo y pelea por el cupo de carne",
-   "resumen": "Primera reunión del Comité de Comercio del acuerdo interino en Montevideo. Sin acuerdo sobre el reparto del cupo de 99.000 t de carne al 7,5% (Paraguay pide 25% para cada país; Argentina, Brasil y Uruguay, según historia exportadora). El 3/12 se reúne el Consejo de Comercio. La cumbre del Mercosur es el 4/12, cuando Argentina asume la presidencia pro tempore.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Mercosur"
-   },
-   "rubros": [
-    "Agro"
-   ],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta"
-   ],
-   "url": "https://www.noticiasagropecuarias.com/2026/11/23/mercosur-ue-los-primeros-6-meses-del-acuerdo-mostraron-avances-comerciales-y-diferencias-por-los-cupos-de-carne/"
-  },
-  {
-   "id": "2026-11-21-la-ue-e-indonesia-firman-su-acuerdo-de-libre-comercio",
-   "fecha_dato": "2026-11-21",
-   "titulo": "La UE e Indonesia firman su acuerdo de libre comercio",
-   "resumen": "Firmado en Bruselas el 21/11 por Šefčovič y Airlangga Hartarto: elimina aranceles en más de 98% de las posiciones en 15 años, con ahorro estimado de entre 600 y 650 millones de euros al año. Se busca aplicarlo en forma provisional a comienzos de 2027.",
-   "tipo": "medida comercial",
-   "eje": "Economía internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Unión Europea"
-   },
-   "rubros": [
-    "Agro",
-    "Industria"
-   ],
-   "subrubros": [],
-   "exposicion": [
-    "Exporta"
-   ],
-   "url": "https://www.brecorder.com/news/40450182/eu-and-indonesia-officially-sign-ambitious-trade-deal"
   },
   {
    "id": "2026-11-19-ee-uu-cupo-de-100-000-t-para-carne-vacuna-argentina",
@@ -1433,7 +1579,7 @@
    "id": "2026-10-04-japon-reapertura-para-la-carne-vacuna-argentina",
    "fecha_dato": "2026-10-04",
    "titulo": "Japón: reapertura para la carne vacuna argentina",
-   "resumen": "Se habilita la carne vacuna deshuesada y madurada y la lengua de zonas libres de aftosa con vacunación. Antes Japón solo aceptaba carne de la Patagonia. Acuerdo anunciado en octubre de 2026. Los primeros envíos dependen de las auditorías del MAFF japonés en las plantas. Sin dato nuevo al 27/11.",
+   "resumen": "Se habilita la carne vacuna deshuesada y madurada y la lengua de zonas libres de aftosa con vacunación. Antes Japón solo aceptaba carne de la Patagonia. Acuerdo anunciado en octubre de 2026. Los primeros envíos dependen de las auditorías del MAFF japonés en las plantas. Sin dato nuevo al 04/12.",
    "tipo": "medida comercial",
    "eje": "Economía internacional",
    "alcance": {
@@ -1455,7 +1601,7 @@
    "id": "2026-09-24-india-rebaja-de-aranceles-al-aceite-crudo-de-soja-y-girasol",
    "fecha_dato": "2026-09-24",
    "titulo": "India: rebaja de aranceles al aceite crudo de soja y girasol",
-   "resumen": "El arancel básico al aceite crudo de soja baja de 10% a 5% (de 16,5% a 11% efectivo) y el del aceite crudo de girasol de 10% a 0% (de 16,5% a 5,5% efectivo). Vigente desde el 24/9/2026. La fuente no indica hasta cuándo. Sin cambios al 27/11.",
+   "resumen": "El arancel básico al aceite crudo de soja baja de 10% a 5% (de 16,5% a 11% efectivo) y el del aceite crudo de girasol de 10% a 0% (de 16,5% a 5,5% efectivo). Vigente desde el 24/9/2026. La fuente no indica hasta cuándo. Sin cambios al 04/12.",
    "tipo": "medida comercial",
    "eje": "Economía internacional",
    "alcance": {
@@ -1477,7 +1623,7 @@
    "id": "2026-09-21-ee-uu-derechos-antidumping-y-compensatorios-al-biodiesel",
    "fecha_dato": "2026-09-21",
    "titulo": "EE.UU.: derechos antidumping y compensatorios al biodiésel",
-   "resumen": "Derechos antidumping de cerca del 74,8% y compensatorios de entre 71,4% y 72,2%: en conjunto, más del 140% (GlobalPorts). Se aplican desde 2018 y la revisión quinquenal de la USITC de 2023 los extendió hasta 2028. Vigentes hasta 2028. El biodiésel quedó afuera del acuerdo comercial firmado en febrero de 2026. Sin novedades en la semana.",
+   "resumen": "Derechos antidumping de cerca del 74,8% y compensatorios de entre 71,4% y 72,2%: en conjunto, más del 140% (GlobalPorts). Se aplican desde 2018 y la revisión quinquenal de la USITC de 2023 los extendió hasta 2028. Vigentes hasta 2028. El biodiésel quedó afuera del acuerdo comercial firmado en febrero de 2026. Sin dato nuevo al 04/12.",
    "tipo": "medida comercial",
    "eje": "Economía internacional",
    "alcance": {
@@ -1522,32 +1668,6 @@
  ],
  "agenda": [
   {
-   "fecha": "2026-11-29",
-   "evento": "Elecciones en España: Generales anticipadas",
-   "eje": "Política internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "España"
-   },
-   "rubros": [],
-   "url": "https://francomartinlopez.github.io/monitormundial/#politica"
-  },
-  {
-   "fecha": "2026-11-29",
-   "evento": "Elecciones en Ecuador: Seccionales (prefectos, alcaldes, concejales) y CPCCS",
-   "eje": "Política internacional",
-   "alcance": {
-    "nivel": "país",
-    "provincia": "",
-    "localidad": "",
-    "pais": "Ecuador"
-   },
-   "rubros": [],
-   "url": "https://francomartinlopez.github.io/monitormundial/#politica"
-  },
-  {
    "fecha": "2026-12-05",
    "evento": "Elecciones en Gambia: Presidencial",
    "eje": "Política internacional",
@@ -1587,6 +1707,19 @@
    "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
   },
   {
+   "fecha": "2026-12-15",
+   "evento": "Decisión de tasas del Banco Central de Chile (Reunión de Política Monetaria)",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Chile"
+   },
+   "rubros": [],
+   "url": "https://www.bcentral.cl/documents/33528/8728153/Comunicado+RPM+octubre+2026.pdf/c04e2f7b-1a4e-4dc5-881c-84c8e4610d17?t=1793133291280"
+  },
+  {
    "fecha": "2026-12-17",
    "evento": "Decisión de tasas del Banco Central Europeo",
    "eje": "Economía internacional",
@@ -1598,6 +1731,32 @@
    },
    "rubros": [],
    "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Dato final de inflación de noviembre de la zona euro (Eurostat)",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Unión Europea"
+   },
+   "rubros": [],
+   "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most"
+  },
+  {
+   "fecha": "2026-12-17",
+   "evento": "Decisión de tasas del Banco de Inglaterra",
+   "eje": "Economía internacional",
+   "alcance": {
+    "nivel": "país",
+    "provincia": "",
+    "localidad": "",
+    "pais": "Reino Unido"
+   },
+   "rubros": [],
+   "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
   },
   {
    "fecha": "2026-12-18",
